@@ -1,0 +1,15 @@
+# Configuration for NGSI-LD backend
+# This profile demonstrates the NGSI-LD integration patterns
+
+demo:
+  backend: "ngsi-ld"
+  storage:
+    type: "ngsi-ld"
+    description: "NGSI-LD Context Broker integration (simulated for demo)"
+    broker:
+      url: "http://localhost:1026"
+      tenant: "tmforum-demo"
+
+logger:
+  levels:
+    org.fiware.tmforum.demo.repository.NgsiLdRepository: DEBUG

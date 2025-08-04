@@ -1,0 +1,12 @@
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/events/DemoEventHandler.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/repository/DemoRepository.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/events/EventHandler.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/repository/InMemoryRepository.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/domain/BaseEntity.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/rest/CustomerController.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/Application.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/config/DemoConfiguration.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/rest/ProductController.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/domain/Product.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/domain/Customer.java
+/home/runner/work/tmforum-api/tmforum-api/tmforum-poc-demo/src/main/java/org/fiware/tmforum/demo/repository/NgsiLdRepository.java

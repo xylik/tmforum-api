@@ -1,0 +1,12 @@
+# Configuration for in-memory backend
+# This profile is used for development and testing
+
+demo:
+  backend: "in-memory"
+  storage:
+    type: "in-memory"
+    description: "Simple in-memory storage for development and testing"
+
+logger:
+  levels:
+    org.fiware.tmforum.demo.repository.InMemoryRepository: DEBUG

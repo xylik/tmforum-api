@@ -1,0 +1,27 @@
+micronaut:
+  application:
+    name: tmforum-poc-demo
+  server:
+    port: 8080
+    host: localhost
+  http:
+    client:
+      read-timeout: 30s
+
+# Default configuration
+demo:
+  name: "TMForum PoC Demo"
+  description: "Demonstration of TMForum API architectural patterns"
+  version: "1.0.0"
+
+# Logging configuration
+logger:
+  levels:
+    root: INFO
+    org.fiware.tmforum.demo: DEBUG
+    reactor.netty: INFO
+    io.micronaut: INFO
+
+# Default to in-memory profile for simplicity
+micronaut:
+  environments: in-memory
